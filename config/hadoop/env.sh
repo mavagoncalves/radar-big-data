@@ -1,0 +1,8 @@
+export JAVA_HOME="${JAVA_HOME:-$(dirname "$(dirname "$(readlink -f "$(command -v javac)")")")}"
+export HADOOP_HOME="$HOME/radar-hadoop/hadoop-3.5.0"
+export HADOOP_CONF_DIR="$HOME/radar-hadoop/conf"
+export YARN_CONF_DIR="$HOME/radar-hadoop/conf"
+export HADOOP_MAPRED_HOME="$HOME/radar-hadoop/hadoop-3.5.0"
+export HADOOP_LOG_DIR="$HOME/radar-hadoop/logs"
+export HADOOP_PID_DIR="$HOME/radar-hadoop/run"
+export PATH="$JAVA_HOME/bin:$HOME/radar-hadoop/hadoop-3.5.0/bin:$PATH"
