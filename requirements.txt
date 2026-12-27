@@ -1,3 +1,5 @@
 mat-io
 pyspark
 pyspark-stubs
+python-dotenv
+psutil
