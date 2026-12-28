@@ -27,11 +27,11 @@ def print_memory_usage(label: str = ""):
     mem_mb = process.memory_info().rss / (1024 ** 2)
     print(f"[Memory{' - ' + label if label else ''}] {mem_mb:.2f} MB")
 
-def dataset_directory(user: str = USER) -> Path:
-    return Path("/user") / user / "datasets"
+def raw_dataset_directory(user: str = USER) -> Path:
+    return Path("/user") / user / "radar" / "raw"
 
 def speed_dir(speed: Speed) -> Path:
-    return dataset_directory() / Path(f"{speed.value}{PART_ONE}")
+    return raw_dataset_directory() / Path(f"{speed.value}{PART_ONE}")
 
 def load_speed(speed: Speed):
     speed_directory = speed_dir(speed)
