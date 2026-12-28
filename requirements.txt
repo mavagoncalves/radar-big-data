@@ -3,3 +3,7 @@ pyspark
 pyspark-stubs
 python-dotenv
 psutil
+pandas-stubs
+numpy
+pandas
+pyarrow
